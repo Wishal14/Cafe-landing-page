@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+strong {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}*/
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: hsl(60, 33%, 94%);
+    color: #333;
+}
+
+/* Navbar container */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: rgb(245, 183, 76);
+    padding: 10px 80px;
+}
+
+/* Left Section */
+.search-bar {
+    display: flex;
+    align-items: center;
+    padding: 8px 30px;
+    padding-right: 60px;
+    border: 1px solid rgb(245, 183, 76);
+    outline: none;
+    border-radius: 50px;
+}
+
+.search-container {
+    position: relative;
+    display: inline-block;
+}
+
+.search-container i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgb(245, 183, 76);
+    font-size: 14px;
+}
+
+/* Center Section */
+.center-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.centre-section i {
+    font-size: xxx-large;
+}
+
+.site-name {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.site-name pre {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* Right Section (Navbar) */
+.right-section {
+    display: flex;
+    gap: 25px;
+}
+
+.right-section a {
+    color: rgb(245, 183, 76);
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.right-section a:hover {
+    color: plum;
+
+}
+
+/*Body*/
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    margin-top: -100px;
+}
+
+.img {
+    margin-left: 370px ;
+}
+
+.recipe-container {
+    padding: 30px;
+    background-color: white;
+    box-shadow: 2px 2px 20px wheat;
+    border-radius: 15px;
+    width: 300px;
+    margin-left: 50px;
+}
+.recipe-container h1{
+    font-size: 25px;
+}
+
+.recipe-container p{
+    padding: 10px 0;
+}
+.recipe-container button{
+ width: 100%;
+ margin-top: 20px;
+ padding: 5px 0;
+ background-color: burlywood;
+ border-radius: 15%;
+ border: none;
+ color: aliceblue;
+ font-weight: bolder;
+ font-size: large;
+
+}
+
+.recipe-container .recipe ul li{
+   padding-top: 5px;
+}
